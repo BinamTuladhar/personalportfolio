@@ -1,16 +1,43 @@
-# React + Vite
+# 🌐 Personal Portfolio - Binam Ratna Tuladhar
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my personal portfolio website built using **React**.  
+It showcases my skills, projects, and experience as a **4th Year B.Tech student**.  
+The goal of this portfolio is to present my technical work professionally and maintain an active online developer presence.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 👨‍🎓 About Me
 
-## React Compiler
+**Name:** Binam Ratna Tuladhar  
+**Education:** B.Tech – 4th Year  
+**Interest Areas:** Full-Stack Development, Web Applications, Cloud-Based Systems  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🚀 Core Skills
+- React  
+- Node.js  
+- Express.js  
+- MongoDB  
+- Firebase  
+- JavaScript  
+- Python  
+
+### 🤝 Soft Skills
+- Problem Solving  
+- Team Collaboration  
+- Time Management  
+- Adaptability  
+- Communication  
+
+---
+
+## 📌 Projects Featured in Portfolio
+
+| Project | Description | Tech Used |
+|---------|-------------|-----------|
+| **E-Commerce Web App** | Full-stack shopping platform with login, cart, and payment flow | React, Node.js, MongoDB |
+| **Real-Time Chat App** | Live messaging with Firebase authentication & online status | React, Firebase |
+| **Task Management Dashboard** | Drag-and-drop UI for organizing tasks and progress | React, Express, MongoDB |
